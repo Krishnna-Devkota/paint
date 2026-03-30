@@ -3,13 +3,25 @@
 :root {
   --background: #ffffff;
   --foreground: #171717;
+  --primary: #FDFBD4;
+  --nav-color: #F37F36;
+  --box-1: #A1C3E7;
+  --box-2: #9B9F91;
+  --accent: #FBB7B7;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-nav-color: var(--nav-color);
+  --color-box-1: var(--box-1);
+  --color-box-2: var(--box-2);
+  --color-accent: var(--accent);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+  --font-accent: var(--font-jersey);
+  --font-nav-text: var(--font-island);
 }
 
 @media (prefers-color-scheme: dark) {
@@ -20,7 +32,7 @@
 }
 
 body {
-  background: var(--background);
+  background: var(--primary);
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
