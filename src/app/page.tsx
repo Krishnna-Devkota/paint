@@ -8,8 +8,12 @@ export default function Home() {
   const { scrollYProgress } = useScroll();
 
   // Deep overlap and synchronized mapping for definitive zero-gap finish
-  const brushY = useTransform(scrollYProgress, [0.05, 1.5], ["0vh", "150vh"]);
-  const paintHeight = useTransform(scrollYProgress, [0.05, 1.5], ["0vh", "350vh"]);
+  const brushY = useTransform(scrollYProgress, [0.05, 1.5], ["0vh", "30vh"]);
+  const paintHeight = useTransform(
+    scrollYProgress,
+    [0.05, 1.5],
+    ["0vh", "220vh"]
+  );
   const paintOpacity = 1;
 
   return (
